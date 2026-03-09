@@ -9,6 +9,5 @@ class EmployeeRegistrySchema(BaseEmployeeSchema, PasswordValidationMixin):
         [role.value for role in EmployeeRoleEnum]
     ))
 
-
 class EmployeeSignInSchema(BaseEmployeeSchema, PasswordValidationMixin):
     password_error = 'Not a valid password!'

@@ -6,3 +6,4 @@ class EmployeeRoleEnum(enum.Enum):
     ARCHAEOLOGIST = "Archaeologist"
     RESTORER = "Restorer"
     GUIDE = "Guide"
+
